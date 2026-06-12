@@ -72,7 +72,7 @@ function CardContent({ className, ...props }: DivProps) {
 const projects = [
   {
     title: "ERP Sales Intelligence Platform",
-    period: "2026",
+    period: "2026 – Present",
     type: "Data Intelligence Platform",
     icon: Database,
     summary:
@@ -143,7 +143,7 @@ const projects = [
     product: "",
   },
   {
-    title: "Tourism Trend Analysis System",
+    title: "Travel Trend Miner",
     period: "2025 - 2026",
     type: "Data Pipeline + Trend Mining",
     icon: Rocket,
@@ -235,33 +235,65 @@ const projects = [
 ];
 
 const awards = [
-  "1st Prize - BrightData Track, LotusHacks x HackHarvard x GenAI Fund Vietnam Hackathon (2026)",
-  "2nd Prize - Innovation Idea Competition, UIT Bootcamp",
-  "Top 5 - Cursor Hackathon HCMC (2025)",
-  "Top 6 - IT Arena Competition (2025)",
-  "9th Place - Wecode Challenge, UIT Bootcamp (2025)",
-  "3rd Prize - Olympic 30/4 Mathematics (2022)",
+  "Top 1 talented intern — IT Accelators from Netcompany (2026)",
+  "3rd Prize — AI in business — UEL competition (2026)",
+  "1st Prize — Bright Data Track, HackHarvard x GenAI Fund Vietnam (2026)",
+  "2nd Prize — Innovation Idea Competition, UIT Bootcamp (2025)",
+  "Top 5 — Cursor Hackathon Ho Chi Minh City (2025)",
+  "Top 6 — IT Arena Competition (2025)",
+  "9th Place — Wecode Challenge, UIT Bootcamp (2025)",
+  "3rd Prize — National Olympic 30/4 Mathematics (2022)",
 ];
 
 const skills = [
   { name: "Python", icon: Code2 },
   { name: "TypeScript", icon: Code2 },
+  { name: "SQL", icon: Database },
   { name: "FastAPI", icon: Server },
-  { name: "Flask", icon: Server },
+  { name: "NestJS", icon: Server },
   { name: "React", icon: Layers3 },
+  { name: "RAG / RecSys", icon: ScanSearch },
   { name: "PostgreSQL", icon: Database },
   { name: "Qdrant / Milvus", icon: Database },
-  { name: "Semantic Retrieval", icon: ScanSearch },
-  { name: "PyTorch", icon: Brain },
-  { name: "TensorFlow", icon: Cpu },
-  { name: "YOLOv8", icon: Radar },
-  { name: "Pandas / NumPy", icon: Database },
+  { name: "ETL Pipelines", icon: Rocket },
   { name: "Docker / Git", icon: Rocket },
+  { name: "PyTorch / CV", icon: Brain },
+];
+
+const experiences = [
+  {
+    title: "AI Engineer",
+    company: "Cellusys",
+    period: "2026 – Present",
+    description:
+      "Designing and developing AI-powered features and intelligent automation systems for telecom-grade products. Building and optimizing machine learning pipelines for real-time data processing and integrating AI capabilities into existing product infrastructure.",
+  },
+  {
+    title: "Data Engineer & Systems Developer",
+    company: "Vinalanai (Startup)",
+    period: "3/2025 – 4/2026",
+    description:
+      "Built automated data mining pipelines for beauty and cosmetics market intelligence. Developed a local operations management system for import/export inventory and integrated workflows across marketing and accounting.",
+  },
+  {
+    title: "Freelance Software Developer",
+    company: "Self-Employed",
+    period: "2025 – Present",
+    description:
+      "Designed and delivered end-to-end integrated sales management systems for domestic and international small businesses, covering orders, inventory, and reporting. Provided ongoing technical support and iterative improvements post-deployment.",
+  },
+  {
+    title: "Programming Instructor",
+    company: "Algorithmics",
+    period: "2024 – Present",
+    description:
+      "Teaching Python and logic, simplifying complex coding concepts for students.",
+  },
 ];
 
 const extras = [
-  "IELTS 6.0",
-  "Computational Thinking for Problem Solving - University of Pennsylvania",
+  "English: IELTS 7.0",
+  "Certificate: Computational Thinking for Problem Solving — University of Pennsylvania",
 ];
 
 const loaderWords = ["Designing", "Integrating", "Optimizing", "Deploying"];
@@ -1017,7 +1049,7 @@ export default function PortfolioReimagined() {
                     }`}
                   >
                     <span className="block">Le The Vinh</span>
-                    <GradientRole text="AI Engineering Student / Systems Builder" />
+                    <GradientRole text="AI Engineer · Data Intelligence" />
                   </motion.h1>
 
                   <motion.p
@@ -1028,11 +1060,10 @@ export default function PortfolioReimagined() {
                       isDark ? "text-slate-300" : "text-slate-600"
                     }`}
                   >
-                    AI Engineering student focused on data intelligence,
-                    machine learning systems, and production-minded backend
-                    design. I build practical AI products across semantic
-                    retrieval, computer vision, analytics pipelines, and
-                    deployment-ready services.
+                    Information Systems student at UIT focused on data
+                    intelligence and AI system design. I build high-performance
+                    backend systems and automated pipelines, delivering scalable
+                    AI solutions for ERP, finance, and education.
                   </motion.p>
 
                   <motion.div
@@ -1042,9 +1073,9 @@ export default function PortfolioReimagined() {
                     className="mt-6 flex flex-wrap gap-3"
                   >
                     {[
-                      "Machine Learning Systems",
-                      "Semantic Retrieval",
-                      "Computer Vision",
+                      "Data Intelligence",
+                      "RAG Systems",
+                      "Backend APIs",
                     ].map((item, index) => (
                       <span
                         key={item}
@@ -1103,7 +1134,7 @@ export default function PortfolioReimagined() {
                   >
                     {[
                       { label: "Projects", value: "9+" },
-                      { label: "Awards", value: "6" },
+                      { label: "Awards", value: "8" },
                       { label: "Focus", value: "AI Systems" },
                     ].map((item) => (
                       <div
@@ -1221,14 +1252,14 @@ export default function PortfolioReimagined() {
                           isDark ? "text-white" : "text-slate-900"
                         }`}
                       >
-                        1st Prize - BrightData Track
+                        Top 1 talented intern
                       </div>
                       <p
                         className={`mt-2 text-sm leading-7 ${
                           isDark ? "text-slate-300" : "text-slate-600"
                         }`}
                       >
-                        LotusHacks x HackHarvard x GenAI Fund Vietnam Hackathon.
+                        IT Accelators from Netcompany (2026).
                       </p>
                     </CardContent>
                   </Card>
@@ -1280,7 +1311,7 @@ export default function PortfolioReimagined() {
                       isDark ? "text-slate-400" : "text-slate-500"
                     }`}
                   >
-                    AI Engineering | Data Intelligence | Computer Vision | Retrieval Systems
+                    AI Engineer · Data Intelligence · Backend Systems
                   </div>
                 </motion.div>
 
@@ -1387,11 +1418,10 @@ export default function PortfolioReimagined() {
                       isDark ? "text-slate-300" : "text-slate-600"
                     }`}
                   >
-                    I am an AI Engineering student at UIT with experience in
-                    machine learning system design, backend services, automated
-                    data pipelines, semantic retrieval, and real-time computer
-                    vision. I focus on turning models and data workflows into
-                    production-minded systems that solve concrete problems.
+                    I am an AI Engineer and UIT Information Systems student
+                    focused on data intelligence, backend services, automated
+                    pipelines, semantic retrieval, and production-minded system
+                    design across ERP, finance, and education.
                   </p>
 
                   <div className="mt-8 flex flex-wrap gap-3">
@@ -1418,8 +1448,8 @@ export default function PortfolioReimagined() {
 
                 <div className="grid gap-4 sm:grid-cols-2">
                   {[
-                    { icon: Brain, title: "Profile", value: "AI Engineering Student" },
-                    { icon: Code2, title: "Core Stack", value: "Python, TypeScript, FastAPI" },
+                    { icon: Brain, title: "Profile", value: "AI Engineer" },
+                    { icon: Code2, title: "Core Stack", value: "Python, TypeScript, NestJS" },
                     { icon: Shield, title: "Strength", value: "Data Intelligence + ML Systems" },
                     { icon: GraduationCap, title: "Education", value: "UIT - VNUHCM" },
                   ].map((item, idx) => (
@@ -1871,37 +1901,39 @@ export default function PortfolioReimagined() {
                             </div>
                           </div>
 
-                          <div
-                            className={`rounded-2xl border p-5 ${
-                              isDark
-                                ? "border-white/10 bg-white/5"
-                                : "border-slate-200 bg-slate-50"
-                            }`}
-                          >
-                            <div
-                              className={`text-base font-semibold ${
-                                isDark ? "text-white" : "text-slate-900"
-                              }`}
-                            >
-                              Programming Teacher - Algorithmics
-                            </div>
-                            <div
-                              className={`mt-1 text-sm ${
-                                isDark ? "text-slate-400" : "text-slate-500"
-                              }`}
-                            >
-                              2024 - 2026
-                            </div>
-                            <div
-                              className={`mt-3 text-sm leading-7 ${
-                                isDark ? "text-slate-300" : "text-slate-600"
-                              }`}
-                            >
-                              Taught Python and problem-solving, and guided
-                              students in algorithmic thinking and coding
-                              fundamentals through structured learning plans
-                              and performance-oriented practice.
-                            </div>
+                          <div className="space-y-4">
+                            {experiences.map((role) => (
+                              <div
+                                key={`${role.company}-${role.title}`}
+                                className={`rounded-2xl border p-5 ${
+                                  isDark
+                                    ? "border-white/10 bg-white/5"
+                                    : "border-slate-200 bg-slate-50"
+                                }`}
+                              >
+                                <div
+                                  className={`text-base font-semibold ${
+                                    isDark ? "text-white" : "text-slate-900"
+                                  }`}
+                                >
+                                  {role.title} — {role.company}
+                                </div>
+                                <div
+                                  className={`mt-1 text-sm ${
+                                    isDark ? "text-slate-400" : "text-slate-500"
+                                  }`}
+                                >
+                                  {role.period}
+                                </div>
+                                <div
+                                  className={`mt-3 text-sm leading-7 ${
+                                    isDark ? "text-slate-300" : "text-slate-600"
+                                  }`}
+                                >
+                                  {role.description}
+                                </div>
+                              </div>
+                            ))}
                           </div>
                         </CardContent>
                       </Card>
